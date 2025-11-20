@@ -90,6 +90,14 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Non-Functional Requirements
+
+*Consider principles from the project constitution.*
+- **NFR-001 (Security)**:
+- **NFR-002 (Ethical AI)**:
+- **NFR-003 (Accessibility)**:
+- **NFR-004 (Scalability)**:
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]

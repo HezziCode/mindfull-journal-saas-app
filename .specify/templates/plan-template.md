@@ -31,7 +31,14 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **[ ] I. Code Quality**: Does the plan account for strict typing, naming conventions, and modular design?
+- **[ ] II. Testing**: Is there a clear strategy for unit, integration, and E2E testing?
+- **[ ] III. Error Handling**: Does the design include specifications for custom exceptions and user-friendly error messages?
+- **[ ] IV. Security**: Are security best practices (input validation, no hardcoded secrets, encryption) incorporated?
+- **[ ] V. Documentation**: Is there a plan for updating READMEs, adding code comments, and generating API docs?
+- **[ ] VI. Ethical AI**: If applicable, does the plan address AI disclaimers and potential bias?
+- **[ ] VII. Accessibility**: Does the design consider ARIA compliance and localization?
+- **[ ] VIII. Scalability**: Are free-tier constraints and resource limiting addressed?
 
 ## Project Structure
 
